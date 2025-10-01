@@ -1,0 +1,158 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Layout Containers */
+.main,
+.data-field {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Stack Container */
+.stack {
+  position: relative;      /* stack children relative to this */
+  width: 200px;
+  height: 200px;           /* show only top card height */
+}
+
+/* Card Styling */
+.card {
+  position: absolute;      /* stack cards on top of each other */
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.25);
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 16px;
+  color: #565252;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* Default stacked offset effect for first 3 cards */
+.stack .card:nth-child(1) {
+  z-index: 3;
+}
+.stack .card:nth-child(2) {
+  transform: translateY(20px);
+  z-index: 2;
+}
+.stack .card:nth-child(3) {
+  transform: translateY(40px);
+  z-index: 1;
+}
+
+/* Hidden helper class */
+.hidden {
+  display: none !important;
+}
+
+/* Profile Section */
+.profile {
+  margin-bottom: 8px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.profile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Address & Booking Sections */
+.address,
+.booking {
+  margin-top: 8px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Contact Buttons */
+.contact {
+  margin-top: 8px;
+  display: flex;
+  gap: 10px;
+}
+
+/* Control Buttons (Add, Up, Down) */
+.control {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.control img {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  padding: 4px;
+  box-shadow: 5px 5px 10px rgb(183, 181, 181);
+}
+
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+/* Form Styling */
+.data-field {
+  display: none; /* hidden by default */
+  flex-direction: column;
+}
+
+.form {
+  width: 280px;
+  padding: 15px;
+  border: 1px solid gray;
+  border-radius: 10px;
+  background-color: #fff;
+}
+
+.input {
+  width: 100%;
+  height: 30px;
+  margin-bottom: 15px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 10px;
+  background-color: #e4e1e1;
+}
+
+/* Category Options */
+.tag-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+/* Form Buttons */
+.note-btn,
+.close-btn {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  margin-top: 8px;
+  border-radius: 10px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.note-btn {
+  background-color: #1e1d1d;
+}
+
+.close-btn {
+  background-color: #601b1b;
+}

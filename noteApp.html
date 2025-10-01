@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Note App</title>
+    <link rel="stylesheet" href="noteApp.css">
+</head>
+
+<body>
+
+    <!-- Form Section -->
+    <section class="data-field">
+        <form class="form">
+            <!-- Image URL -->
+            <label for="image-url">Image URL</label>
+            <input id="image-url" name="image-url" class="input" type="url" placeholder="Enter image link" required>
+
+            <!-- Full Name -->
+            <label for="full-name">Full Name</label>
+            <input id="full-name" name="full-name" class="input" type="text" placeholder="Enter full name" required>
+
+            <!-- Home Town -->
+            <label for="home-town">Home Town</label>
+            <input id="home-town" name="home-town" class="input" type="text" placeholder="Enter home town" required>
+
+            <!-- Purpose -->
+            <label for="purpose">Purpose</label>
+            <input id="purpose" name="purpose" class="input" type="text" placeholder="Enter purpose" required>
+
+            <!-- Category -->
+            <fieldset class="category">
+                <legend>Category</legend>
+
+                <label class="tag-checkbox">
+                    <input type="radio" name="category" value="emergency" required>
+                    <span>Emergency</span>
+                </label>
+
+                <label class="tag-checkbox">
+                    <input type="radio" name="category" value="important">
+                    <span>Important</span>
+                </label>
+
+                <label class="tag-checkbox">
+                    <input type="radio" name="category" value="urgent">
+                    <span>Urgent</span>
+                </label>
+
+                <label class="tag-checkbox">
+                    <input type="radio" name="category" value="no-rush">
+                    <span>No Rush</span>
+                </label>
+            </fieldset>
+
+            <!-- Buttons -->
+            <div class="form-actions">
+                <button type="submit" class="note-btn">Create Note</button>
+                <button type="button" class="close-btn">Close</button>
+            </div>
+        </form>
+    </section>
+
+    <!-- Main Section -->
+    <main class="main">
+        <aside class="control">
+            <button class="add-btn" aria-label="Add">
+                <img src="plus.png" alt="Add">
+            </button>
+            <button class="up-btn" aria-label="Move Up">
+                <img src="up-arrow.png" alt="Up">
+            </button>
+            <button class="down-btn" aria-label="Move Down">
+                <img src="arrow-down.png" alt="Down">
+            </button>
+        </aside>
+
+        <div class="stack">
+            <!-- Cards will be dynamically inserted here -->
+        </div>
+    </main>
+
+    <script src="noteApp.js"></script>
+</body>
+
+</html>
